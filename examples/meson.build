@@ -22,3 +22,9 @@ executable(
     dependencies: libcxlmi_dep,
     include_directories: [inc]
 )
+executable(
+    'cxl-cel-check',
+    ['cxl-cel-check.c'],
+    dependencies: libcxlmi_dep,
+    include_directories: [inc]
+)
